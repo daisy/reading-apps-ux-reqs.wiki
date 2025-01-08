@@ -6,7 +6,7 @@ As a student in middle school, he needs to read the materials provided to him by
 Louis also enjoys reading fiction in his own time. He likes to browse the catalogue to find the latest titles from his favorite authors, and to discover new ones.
 
 ## Oxana
-Oxana has dyslexia and dyspraxia and loves how her favourite reading apps have made books much more enjoyable for her.
+Oxana (22) loves how her favourite reading apps have made books much more enjoyable for her, now the official diagnosis of dyslexia and dyspraxia allows her access to the specialist library.
 
 She mostly reads on her tablet computer in the evenings at weekends, steadily working through the books she has downloaded from her specialist library. Oxana likes to read visually, through audio, and ideally the combination of both. She prefers a sans serif font set at a larger text size with a green background. For the more challenging titles she will set the margins to reduce the number of words on each line.
 
