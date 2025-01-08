@@ -1,0 +1,1 @@
+![DAISY Consortium logo](https://daisy.org/wp-content/uploads/2019/04/daisy_high.jpg)
