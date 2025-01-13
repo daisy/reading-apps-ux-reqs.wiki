@@ -12,6 +12,15 @@ She mostly reads on her tablet computer in the evenings at weekends, steadily wo
 
 Oxana will often read with eyes and ears. She'll listen to the book using text to speech whilst visually following along with the sentence highlighting. Whilst the voices offered through the app are high quality, her perfect experience is when the ebook is human narrated. Then she has the choice of listening with the narrator, or with the text to speech.
 
+## Ruth
+Ruth (43) has low vision. She loves to read digital novels and would love to do that using an e-reader. However, the low contrast of the font and paper, as well as small navigation buttons and no Lithuanian TTS make it difficult for her to use it over long periods. Instead, she reads books using an app on her computer (or tablet sometimes), usually reading visually and occasionally switching to read aloud. When reading visually, she changes the font, increases its size and widens line spacing. She prefers a paginated layout, as it helps her focus on smaller chunks of text. For read aloud, she only switches it on for books narrated by human voices, as she finds synthetic voices difficult to understand.
+
+## Alex
+Alex (30) has dyslexia and enjoys reading action books. He reads e-books on his tablet. He usually finds and reads e-books on the app of the specialised library. If the book he wants to read is not there, he buys it and reads it on another reading app. In both cases, to make reading easier, he prefers using a black background with white text. He also benefits greatly from a clean view function that only displays the line he is currently reading and highlights it in yellow. For longer sentences or more complex words, he uses TTS to hear how the word should sound.
+
+## Tom
+Tom, a fifth grader, is diagnosed with a reading impairment. To overcome this and be able to read printed books and textbooks, he takes a photo of the text using Google Lens and uses text-to-speech to read the content aloud. He wishes there was a simpler way to access and read the school materials and other books. 
+
 ## Other possible user stories
 * a person with low vision
 * a person who is reading complex technical materials
