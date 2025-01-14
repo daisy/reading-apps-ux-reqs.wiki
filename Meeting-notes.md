@@ -1,3 +1,28 @@
+
+## Working group meeting 13 January 2025
+Richard thanked all the attendees for coming, after the invitation was sent to everyone who registered for the kickoff meeting and to the [mailing list](https://daisylists.org/postorius/lists/reading-apps-ux-reqs.daisylists.org/). George sent a test message in the meeting, and it was confirmed that the message was sent to participants. We decided that we will use the mailing list for announcements from this point.
+
+Richard introduced the key elements of the [GitHub repo](https://github.com/daisy/reading-apps-ux-reqs) that has been set up, these being the meeting notes, [user stories](https://github.com/daisy/reading-apps-ux-reqs/wiki/User-stories), [use cases](https://htmlpreview.github.io/?https://github.com/daisy/reading-apps-ux-reqs/blob/main/use-cases/index.html) and [requirements document](https://htmlpreview.github.io/?https://github.com/daisy/reading-apps-ux-reqs/blob/main/requirements/draft/index.html).
+
+Most of the meeting was spent discussing the 5 user stories that have already been submitted. What additional user stories should we add?
+•	Older people should be well represented
+•	Also children
+•	Someone new to technology, with reference to their reliance on getting started documentation
+•	Someone new to their disability
+•	Using voice input
+•	Someone with a mobility or dexterity impairment
+•	We should note the importance of screen reader specific documentation 
+
+The meeting felt that the approach and length of the existing user stories works well. How do we capture the essential details though? If the details are too much for the user story then we can make an issue and provide the specific details there.
+We saw that George has already made a start on the requirements document, providing an example of how this can be arranged. We discussed that there are already existing several functional requirements that we can put into this document. For many that are well established these are unlikely to be controversial and will get us off to a good start. For example, the fundaments tests used in epubtest.org can be written as functional requirements. We can proceed with this even while we are building our collection of user stories.
+
+The use cases are helpful to provide rationale and specific detail for a functional requirement. For the requirements that are well established (and in many cased implemented) we agreed that we do not need to create use cases for these. We will write the use cases where they are needed to provide the details behind functional requirements as needed.
+Several participants offered to provide use cases before the next meeting. These can be sent to the mailing list or direct to [rorme@daisy.org](mailto:rorme@daisy.org).
+
+In the next meeting we will review the collection of use cases and the requirements document with the requirements adapted from epubtest.org.
+
+Next meeting is on January 27 at 16 UTC
+
 ## Kick off meeting 16 December 2024
 ### Setting the scene
 The kick off meeting was to brief interested people on the initiative, to welcome initial questions and comments, and propose start date and cadence of the working group meetings.
@@ -57,3 +82,4 @@ In terms of timescales, are targeting initial duration 4-6 months, and then if D
 -	March we will start work on the user requirements document we are targeting having a first draft out for comment in May.
 
 Richard and Kirsten concluded by thanking everyone for their interest in this DAISY project.
+
