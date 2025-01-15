@@ -21,7 +21,7 @@ Several participants offered to provide use cases before the next meeting. These
 
 In the next meeting we will review the collection of use cases and the requirements document with the requirements adapted from epubtest.org.
 
-Next meeting is on January 27 at 16 UTC
+Next meeting is on January 27 at 15 UTC / 16 CET
 
 ## Kick off meeting 16 December 2024
 ### Setting the scene
