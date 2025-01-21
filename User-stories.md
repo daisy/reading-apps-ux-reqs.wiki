@@ -39,3 +39,9 @@ Thea is a 70-year-old woman who is both visually impaired and dyslexic. She has 
 
 ## Stefan
 Stefan is 75 years old and was diagnosed 5 years ago with macular degeneration. He still enjoys traveling abroad with his wife. The ability to download audiobooks to his mobile app allows him to listen to his favorite audiobooks without access to the internet (to avoid roaming costs). It is crucial for him to use the app independently, which is possible thanks to its intuitive and simple user interface. He appreciates the large play/pause buttons and the option to choose from different UI themes. Having a dark mode is also important to him. He valued a tutorial recorded in audio files which helped him to learn the most important functions of his app. (submitted by Lukasz)
+
+## Sam
+Sam finds it difficult to speak in a way that others can understand;  along with his physical challenges, in the past he struggled to enjoy one of his favourite pastimes – reading crime novels.  Sam now uses a voice recognition technology which understands how Sam speaks and translates his speech in such a way that he can control reading apps by voice – now, he can read what he wants, when he wants, with full control. (submitted by Steve)
+
+## Emma
+Emma has challenges with regular movement and manipulation.  But two technologies together have revolutionised her ability to interact with books reading apps. She can manipulate her technology using EyeGaze, a means of controlling software through visually focusing and selecting options;  and she uses an element of software that takes account of her tremors – when she touches the screen, her ability to control things is not affected since the system knows she needs more time to position her fingers in the right place. (submitted by Steve)
