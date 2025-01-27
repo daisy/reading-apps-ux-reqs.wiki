@@ -5,6 +5,8 @@ As a student in middle school, he needs to read the materials provided to him by
 
 For longer texts, Louis would like to use a human narrated form. Right now he doesn’t use human narrated audio a lot because he finds the switch between an audio player and a text file difficult, and prefers reading assignments with his braille display. It would be nice to have it all in one program, even more so if he could answer the assignments in-text in the same file, instead of having to switch to a different file or to notes/bookmarks in the margins.
 
+When he's reading a textbook for the first time, Louis wants to have direct access to all images and image descriptions. But when preparing for a test, he would rather leave out certain side bars and image descriptions.
+
 Sometimes, Louis’s school is late in providing the list of books he needs. This means his specialized library has difficulty getting the books ready for him in time. Louis would like to get the first chapters when they’re ready so he can use them in class, and getting the other chapters later. He does need to have his notes and answers synchronized to new book increments. (submitted by Kirsten)
 
 Louis also enjoys reading fiction in his own time. He likes to browse the catalogue to find the latest titles from his favorite authors, and to discover new ones. (submitted by Richard)
