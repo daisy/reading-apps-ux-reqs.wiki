@@ -51,3 +51,11 @@ Sam finds it difficult to speak in a way that others can understand;  along with
 
 ## Emma
 Emma has challenges with regular movement and manipulation.  But two technologies together have revolutionised her ability to interact with books reading apps. She can manipulate her technology using EyeGaze, a means of controlling software through visually focusing and selecting options;  and she uses an element of software that takes account of her tremors – when she touches the screen, her ability to control things is not affected since the system knows she needs more time to position her fingers in the right place. (submitted by Steve)
+
+## Alice
+Alice is 50 years old and works full-time. When she is home, she loves to listen to audio books on her smart speakers she has throughout her house.
+
+Alice connects to her library on her smart speaker and uses the search function to find a book. When she starts reading, she uses voice commands to jump to the beginning of the book. She starts listening and goes about her work at home.
+
+After she has listened for a half hour, she adjusts the speed to her preference. She frequently pauses the recording when interrupted. She restarts from where she left off. When she is finished, she will often ask the smart speaker to play her music. When she starts reading the next day, she expects it to resume from where she left off reading and at the same speech rate.
+
