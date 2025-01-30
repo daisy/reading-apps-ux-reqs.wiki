@@ -20,9 +20,7 @@ There are some more user stories that have been written and can be added to the 
 
 Sean suggested that we have a table or other way to see what disabilities, genders, etc. are covered. Richard agreed, this approach can also help to navigate between the many stories. Sean offered to create something for this.
 
-## Requirements from EPUBTest
-
-### User requirements
+### User requirements from EPUBTest
 Richard: At EPUBTest there are well-established test criteria for fundamental accessibility of ebook reading systems. The test criteria have been adapted into an initial set of user requirements and placed on the Wiki. We can discuss whether these should all be accepted, and do we like the approach?
 
 Sean: it would be possible to streamline the requirements. Some that are written for screen reader users are applicable to users of other assistive technologies.
