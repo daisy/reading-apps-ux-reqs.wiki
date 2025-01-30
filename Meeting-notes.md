@@ -1,4 +1,41 @@
 
+## Working group meeting 27 January 2025 
+### User stories
+Richard: We now have 14 user stories submitted to the project from a wide range of contributors. Any clarification needed?
+
+George provided a use case of Alice who uses a smart speaker. Are these types of devices included? The group decided that the device or platform was not so important, the smart speaker is only the way to access the app. Certainly, voice control is included, and the requirements should be written in such a way as to be agnostic whether the app is used via a smartphone, web browser, smart speaker. The important piece to focus on is the user experience.
+
+How about interactivity? Examples might be taking a quiz to check your understanding or even completing an assignment and submitting it to your teacher. There was a lot of discussion on this topic. 
+
+George mentioned that the details element is natively part of HTML and can be used for the reveal answer scenario. Charles warned that some reading apps have all the details opened by default. 
+
+James said that storing the answers in the app and submitting them externally really expands the complexity and security issues. Ioanna thought it could be possible to open the interactie exercise in an accessible external application. Certainly, these and other parts should be skippable.
+
+Kirsten said +1 to skipability, but their customer feedback is that filling in answers is a pain point. One customer said that having to read the book in one place but then complete the answer in another can be more difficult than solving the actual question. It would need to be within the book itself, or otherwise it would need to be really easy.
+
+George thought it should be able to take notes and save them in a file.
+Charles said that adding bookmarks and notes, then exporting should be requirements. Could that also be used for this use case?
+
+There are some more user stories that have been written and can be added to the Wiki, but the group agreed that we have an excellent range of diverse case, and we can now turn our attention to discussing the requirements. We can refer back to the user stories to check our coverage. If we find we have requirements that do not link back to a user story, then we can consider adding.
+
+Sean suggested that we have a table or other way to see what disabilities, genders, etc. are covered. Richard agreed, this approach can also help to navigate between the many stories. Sean offered to create something for this.
+
+## Requirements from EPUBTest
+
+### User requirements
+Richard: At EPUBTest there are well-established test criteria for fundamental accessibility of ebook reading systems. The test criteria have been adapted into an initial set of user requirements and placed on the Wiki. We can discuss whether these should all be accepted, and do we like the approach?
+
+Sean: it would be possible to streamline the requirements. Some that are written for screen reader users are applicable to users of other assistive technologies.
+
+Hadrien: yes, maybe make the requirements not so specific to a screen reader etc.
+Avneesh: this is a good approach. There are some nitty gritties, with some specificity needed in some cases. A magnification user is not so interested in alt text. The desired behaviour of read aloud is different from a screen reader in some cases.
+Hadrien: another difference is that with read aloud the implementor has a lot of control of the experience, with a screen reader it is really on the screen reader itself, the app developer is in their hands.
+George: maybe we could capture this by referring to compatibility with assistive technologies.
+
+Richard: ok, so before the next meeting we will go through the requirements we drafted and take this approach. General where possible, and speciific where required. Let's see how that comes out.
+
+Next meeting we can review the new version. We will also discuss the Functional Requirements document that George drafted. How the document should be organized, what form should the requirements take. We will really appreciate the inputs from app developers for this discussion.
+
 ## Working group meeting 13 January 2025
 Richard thanked all the attendees for coming, after the invitation was sent to everyone who registered for the kickoff meeting and to the [mailing list](https://daisylists.org/postorius/lists/reading-apps-ux-reqs.daisylists.org/). George sent a test message in the meeting, and it was confirmed that the message was sent to participants. We decided that we will use the mailing list for announcements from this point.
 
