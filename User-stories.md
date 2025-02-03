@@ -59,3 +59,8 @@ Alice connects to her library on her smart speaker and uses the search function 
 
 After she has listened for a half hour, she adjusts the speed to her preference. She frequently pauses the recording when interrupted. She restarts from where she left off. When she is finished, she will often ask the smart speaker to play her music. When she starts reading the next day, she expects it to resume from where she left off reading and at the same speech rate.
 
+## Simona 40 years old
+Simona is a 40 years old blind professional with eclectic tastes, including books with rich information such as bibliography and notes. She wants an easy way to access these parts as she reads the main text continuously, or to choose to skip them. Simona is multitasking and enjoys using voice control on her smart phone to do time jumps or control speed like in other mainstream audiobook players such as Audible.
+
+## Liviu 70 years old
+Liviu is 70 years old and adapting to recent vision and cognition loss. He is intimidated by new technology so prefers a simple player that suggests the next book to read from his bookshelf. Liviu likes to ask it by voice to play or pause without many other requirements other than remembering where he left off.
