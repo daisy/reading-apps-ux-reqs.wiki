@@ -64,3 +64,13 @@ Simona is a 40 years old blind professional with eclectic tastes, including book
 
 ## Liviu
 Liviu is 70 years old and adapting to recent vision and cognition loss. He is intimidated by new technology so prefers a simple player that suggests the next book to read from his bookshelf. Liviu likes to ask it by voice to play or pause without many other requirements other than remembering where he left off.
+
+## Maria
+Maria (23) is DeafBlind and pursuing a career in massage therapy. She communicates using tactile ASL and reads using a braille display and screen reader technology. Maria enjoys using digital tools for learning, but she struggles with click-by-click visual instructions, which are common in online learning platforms. She finds these inaccessible with her screen reader and prefers screen reader-specific documentation that clearly explains interface navigation.
+
+Maria is highly independent and skilled with assistive technology but often encounters poorly structured digital content that does not account for her navigation needs. She prefers applications that offer text descriptions of interactive elements, consistent keyboard navigation, and braille-friendly formatting. She also enjoys listening to human-narrated books in her free time, using a screen reader to browse and manage her library. 
+
+## Javier
+Javier (19) has ADHD and enjoys reading books about history and science fiction. He struggles with maintaining focus and often loses his place while reading. To help with this, he prefers customizable reading modes that allow him to control font size, line spacing, and background color. He also benefits from text-to-speech (TTS) with adjustable pacing, which helps him stay engaged with the text.
+
+Javier often finds that digital books lack clear structure, making it difficult to follow long passages. He prefers books with built-in summaries, keyword highlighting, and easy navigation to key sections. While he is comfortable using reading apps, he finds it frustrating when interfaces are cluttered or lack focus modes that remove distractions. He would love a reading app that offers reading timers, chapter previews, and personalized book recommendations to help him manage his reading habits. 
