@@ -1,3 +1,60 @@
+## Working group meeting 10 February 2025 
+### User stories
+Richard: We now have 18 user stories submitted to the project. Thanks to Ioana for telling us about Simona and Liviu, and thanks to Sean for adding Maria and Javier.
+
+Sean: I had analyzed the WHO data for disability distribution. Noting that our focus is on people with print disabilities, we can strengthen our user stories. I have  submitted the user stories for Maria who is DeafBlind and Javier who has ADHD. I also suggest updating the user stories about Liviu, Thea, Sam, Oscar and Alex. By adding some additional assistive technologies and barriers this will give us broader coverage. I will liase with the original authors to discuss possible new wording.
+
+Avneesh: We should now move the user stories from the wiki to an HTML page so that we can reference them better.
+
+### User requirements
+
+Richard: Last meeting there was a discussion of the test criteria from EPUBTest adapted into an initial set of user requirements. 
+
+Kirsten: The user requirements have been revised accordingly. The approach was to revise the requirements to be more general where possible, and specific where required. It was also possible to remove some duplication, reducing the number from 30 to 25.
+
+### Functional requirements document
+
+Richard: George drafted a template Functional requirements document. I think the essential items to note include:
+- an ID or number
+- User need statement
+- Priority (perhaps "essential" or "desirable")
+
+Should each user need to have a reference to user story? It was felt that this was a good approach, sometime there may be a link to more than one.
+
+How should we expand on the user need statement?
+
+Yorick: the approach on EPUBTest.org is good, it helps really explain what is required and how to test successful implementation.
+
+Mattias: yes, agree, that is a good approach. But I am confused, are the user requirements different to the functional requirements?
+
+Avneesh: our terminology has become confused. Let's rename the document from "Functional Requirements" to "User Requirements". This is what was discussed and agreed at the DAISY board meeting.
+
+Mattias: That helps a lot!
+
+Richard: How can we best organise this document?
+
+Charles: The current headings of the document take us in a direction, but then I wonder where we go from here. Rather than imposing this structure of the initial headings, better we just start adding the 25 user requirements.
+
+Craig: I think a structure will fairly quickly make itself obvious.
+
+Richard: OK, we will rename the document and bring in the 25 user requirements we have developed from EPUBTest, with an id. We discussed before that these are all essential, so that is what we will put until we decide otherwise. And we will link these to user stories. This way we will really start to see the document coming to life.
+
+### Requirements incoming!
+
+Richard: The items we identified from EPUBTest are just the start; we build out the requirements that will capture the breadth of needs we can read about in the user stories. Manfred already thought of three and posted these in the issue tracker. Let's discuss a process for how we handle these.
+
+The process can be:
+- anyone can submit user requirement as an issue
+- we then check that it is in scope and not a duplicate
+- we will link it to a user story (or perhaps we need a new one)
+- refine will refine in discussion on the issue tracker and in the workgin group as required
+- we can also set the priority this way
+- when we have a consensus, we can include in the reference document
+- then we close the issue
+
+Various: Agreed, this looks good
+
+Richard: Great, then we will welcome your submissions. We should see quite a few changes happening before the next meeting. I look forward to good discussions on the issue tracker and on the email list.
 
 ## Working group meeting 27 January 2025 
 ### User stories
