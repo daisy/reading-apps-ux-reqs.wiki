@@ -1,4 +1,79 @@
-## Working group meeting 10 February 2025 
+## Working group meeting 24 February 2025 
+###	User stories
+Richard mentioned that the 18 user stories have neen moved from the wiki to the [user stories HTML document](https://daisy.github.io/reading-apps-ux-reqs/requirements/draft/). 
+
+It will be good to add a table at the top of the document. This can be a summary and provide navigation to the different user stories.
+
+Sean is contacting the original authors of the user stories where these could be amended slightly to provide some more balance and coverage. If there are changes agreed then he can email Richard or Kirsten to make the changes.  
+
+###	User Requirements Document
+The Functional Requirements document has been renamed to User Requirements.  The 26 user requirements that we have already are grouped by themes which can be renamed and reorganised as the document develops.
+
+For each we will have an identifier, a user requirement statement (as a heading), explanatory text, link to a user story, and links to sources. There is still more to do for the requirements we have adapted from EPUBTest.
+
+Note that the user requirements are numbered in the document, but these numbers will change as new items are inserted. So when referring to the user requirements in the document it is best the use the user statement.
+
+It was agreed that document looks good enough for now.
+
+### Editors for the Documents
+At the moment Kirsten de Haan and Richard Orme are currently the editors of the documents. There is plenty to do and we want to move through this project quickly. The intention is to have a first version published by early June. 
+
+If there are volunteers to help with the editing then please reach out to Kirsten or Richard and we will be happy to explain what is involved.
+
+###	Developing the User Requirements
+We are now building out the requirements that will capture the breadth of user needs in the [issue tracker](https://github.com/daisy/reading-apps-ux-reqs).
+
+George explained how the process has worked for the requirement he suggested. He submitted an issue related to adding bookmarks. The issue was labelled as in scope, and there was then a dicussion in the issue tracker that included adjusting the title of the issue and refingin the language that could go into the user requirements document. We will also identify which user story should be referenced, and which sources can be cited. When there is a settled view the editors will add the relevant text to the user requirements document and close the issue.
+
+Please go ahead and add issues. Don’t worry too much about the title and description, these are refined in the discussion.
+
+In the call we can discuss issues that are not so simple to resolve over email or in GitHub.
+
+Richard asked about how we can best organise the discussions so that we are not jumping from one topic to another in a call.
+
+George reminded that it is possible to apply more than one label to the issues. This can help with organising them.
+
+Yorick said that approaching this topic by topic is a good approach and we could use the existing structure of the requirements document as a starting point. Sean asked which is the most tricky area, maybe we could attack that first.
+
+George said that the issues relating to workbooks, completing assignments, will be complex. He saw items being evolved on the issue tracker before the editors then refine the comments into what goes into the document. He suggested that we got some of the more straightforward areas in the bag so that we have built up a rhythmn.
+
+Sean agreed that getting some success under belt and help us develop the strategy. Craig agreed with going for the low hanging fruit. Ioana also suggested that we prioritise based on which requirements are required by the most user stories. Richard replied that this could work. But the user stories are quite high level. It isn't always so clear which user stories to link to since specific user requirements are often implicit.
+
+It was agreed that we will proceed with a focus on a particular group of requirements. We discussed which we can start with.
+
+It was agreed that we will approach visual adjustments first and then navigation. Of course, people should feel free to submit issues for other areas, but this will be the priorities in the next calls and for the editors.
+
+## Print or Export part of a book
+We discussed [issue #3 Print part of a book](https://github.com/daisy/reading-apps-ux-reqs/issues/3) and [issue # Mechanism to Export Content Out of the Reading App](https://github.com/daisy/reading-apps-ux-reqs/issues/5)
+
+George asked if this is in scope. Copy and paste from the publication is a more straightforward approach, and then they can paste into a word processor etc. So how much is in scope, if we focussed in on the copy and paste this makes it simpler.
+
+Avneesh suggested that we should work on the issues that have a strong use case. If they do not, then we should not spend time in the first version.
+
+Charles said that a common use case is a student who needs only part of a publication. We then discussed whether this was really a requirement for an editing tool rather than the reading app.
+
+Ioana said that copy and paste seems to be a reasonable scope for this.
+
+Prashant said that students need to be able to reference a section of the book in an assignment. George said that we may need an issue that refers to creating a citation. There are issues posted externally that we can link to in our discussions.
+
+George said that this is linked to the function of exporting part of a book.
+
+Ioana said that she would put exporting (with formatting) ahead of printing. Then the app that is exported to can handle the printing or other hard copy production. Sean said that the export would need to include image descriptions and formatting such as headings, lists, tables.
+
+This was a complex and wide-ranging discussion and we should maybe have a way of prioritizing. Sean suggested Required, Desired, and Ideal.
+
+Kirsten and Richard will discuss the priority levels that we can use and implement these in the issue tracker.
+
+### Revising the UR text to make more general
+Mattias suggested in [About UR 9, 10, 11, 19 and perhaps 12](https://github.com/daisy/reading-apps-ux-reqs/issues/14) that where we have referred to 'screen reader user' we can use a more generic approach to capture all users with title starting with "The user should be able to...".
+
+As we discussed some of the detail of audio announcements, John said that we needed some more nuanced discussion. When it comes to a screen reader the functionality comes from the screen reader itself and the reading app developer should not be bearing this responsibility. Whereas for the read aloud functionlity such as changing voice, speed etc. is for them to take care of. 
+
+Avneesh reflected that there are several items in the EPUBTest requirements that are really screen reader requirements and might be removed in future.
+
+We worked though the issues and we agreed that the user requirements can be renamed to be more generic and then specific requirements can be spelled out in the text. The editors will revise the issues highlighted by Mattias and edit them accordingly.
+
+## Working group meeting 10 February 2025
 ### User stories
 Richard: We now have 18 user stories submitted to the project. Thanks to Ioana for telling us about Simona and Liviu, and thanks to Sean for adding Maria and Javier.
 
