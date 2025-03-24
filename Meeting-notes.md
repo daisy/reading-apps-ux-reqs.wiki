@@ -1,3 +1,26 @@
+## Working group meeting 10 March 2025 
+### Framework for Prioritization
+Kirsten proposed that we use the [MoSCoW prioritisation method](https://www.agilebusiness.org/dsdm-project-framework/moscow-prioririsation.html) and this was accepted.
+
+The priority level can be indicated in the text of the user requirement heading and also provide a separate text field that clearly indicates the priority level. 
+
+Kirsten mentioned that that there are some user requirements that include more than one feature. We need to be careful that we don't mix up multiple items that have different priority levels.
+
+### Visual Adjustments
+The visual adjustment requirements have been added to the document and moved to the beginning for ease of reference.
+
+Mattias asked about the requirement to adjust display brightness, is this the device control or within the app itself. Richard replied that the user requirement is for the app. After some discussion and noting that this feature is provided in some apps but not many, the priority level was set to COULD HAVE.
+
+Changing the typeface of the text: the priority level was set to MUST HAVE.
+
+Changing the size of the text: the priority level was set to MUST HAVE.
+
+Changing the text style: Charles liked the idea of being able to change the test style (for example turn off a blick of italics). However, links should be visually identifiable, usually this is by underlining. Craig said yes, underlining links is good practice. Mattias said that Dolphin has a 'simplify the text' feature. The way the explanation is written at the moment is confusing, kind of the wrong way around. If anything, someone would want to remove the styling rather than make everything underlined or italic. Richard thought this would apply to all the text rather than the use selectively applying it to a selection or a paragraph. Gautier said that Thorium has a 'clean view' for read aloud, removing text decorations. Hadrien said that this can be thought of as text normalization. And then separately, some typefaces have a bold face, and there are variable fonts that provide the capability to display at various font weights. So, we are talking about two different things. Text normalization, and the ability to choose a bolder typeface. This user requirement will be adjusted to refer to text normalisation feature. The priority level was set to COULD HAVE.
+
+Changing the text capitalization: Hadrien mentions this is different territory, since we are now looking at changing the text content and not just the way it is displayed. What about some words (EPUB) that are written in all capitals? John mentioned that the original text formatting should be available to the user, there may be instances such as legal texts where the capitalization is rather important and carries meaning. Charles said that these discussions are making him feel this isn't such a great idea after all because if CSS is not being used then the content would need to be changed. Kirsten wondered if we should be thinking more fron the perspective of the user requirement rather than the technical implementation. Charles says that as a low vision person he hates reading block capitals, takes him twice as long. But he would expect to see EPUB or DAISY as all capitals. Craig said that having sentence case is a good approach. The user should have the control to turn it on or off. Hadrien said that sometimes all caps are used to indicate that someone is shouting. This meaning would be lost and is not conveyed semantically another way. This user requirement will be adjusted to refer to the user being able to force sentence case, that items marked as abbreviations can stay as capitals. The priority level was set to COULD HAVE.
+
+Kirsten and Richard will update the user requirements document to make the changes agreed in this discussion. Next meeting we will continue with the visual adjustments.
+
 ## Working group meeting 24 February 2025 
 ###	User stories
 Richard mentioned that the 18 user stories have neen moved from the wiki to the [user stories HTML document](https://daisy.github.io/reading-apps-ux-reqs/requirements/draft/). 
