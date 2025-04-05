@@ -1,4 +1,38 @@
-## Working group meeting 24 March 2025 
+## Working group meeting 31 March 2025
+### Visual Adjustments
+The changes to the requirements for visual adjustment discussed in the last meeting have been added to the document. We continued reviewing the draft user requirements document. In an effort to try and speed up these conversations, not looking to stop discussion, Richard and Kirsten made a proposal as to what the priority level should be.
+
+**Enlarging Images:** Priority agreed as MUST HAVE.
+Charles asked the question whether we thought about being able to manipulate the image, let's say like to in to reverse? A flip back from dark mode to normal color when moving to image. Richard said it could be added in explanatory text of enlarging issue, might be an option for all potential could haves in explanatory text of must haves. Ioana opted to capture this specific one in the dark mode issue. Comments will be included by the editors in the revision of the requirements document.
+
+**Math:** Priority agreed as MUST HAVE.
+Avneesh stated that requirement needs to be more specified, expecting MathML/LaTeX support not as an image. Richard raised the navigation options, should this contain contrasting highlight or zooming. Charles said this should be both; See the highlight with Read Aloud but to get a good picture of the formula you need to able to explore (zooming, able to read sub/super scripts; Must or Should: no conclusion); Charles also mentioned the ability to adjust colors of math expression (e.g. superscripts) as a could have. We'll probably create a second user requirement under math, which is about being able to zoom in to that expression on its own and do some manipulation.
+
+**Color and Brightness:** Priority agreed as MUST HAVE.
+The ability to change the colors is a must and being able to choose from the full color spectrum is a should. Julija mentioned that it might be useful to highlight that white text with black background is especially useful for dyslexic people. Furthermore it would be good to be able to adjust the color of highlighter. Question is whether this belongs here or in separate user requirement. There is also highlighting in Read Aloud, but not the color of highlighter.
+
+**High Contrast and Magnification features of operating system platform:** Priority agreed as MUST HAVE.
+No discussion.
+
+**Display brightness:** Priority agreed as MUST HAVE.
+Richard asks if this is a must/should/could in app itself or in operating system. Ioana said leave this to the hardware (or could have). Julija said not a must but would be a nice to have. Charles indicated there should be a must have here somewhere, either hardware or app -> developer can decide.
+
+### Other discussed items:
+There are a couple of additional items that came come up in recent discussions with app developers.
+Font size for menu’s; Larger text should also be reflected in the apps. Yorrick indicated this is quite an important feature. It's something they hear back a lot from customers and should be marked as a must have. Prashant indicated that the text should still fit within the space given. 
+
+George mentioned the requirement that users should/could have the ability to show shortcut keys on display. Richard marked this as a visual adjustment topic. Gautier replied that a lot can be done, the problem is about the space you have in the interface. 
+There will be a placeholder for discussion about shortcut keys and also the need for another section on documentation.
+
+John brings in the option that the first time you open the app you get like a wizard that let’s you adjust your comment settings, probably a should or could, not a must. 
+This is another thing to consider in the in the getting started user preferences,
+
+Ioana would like to add a low distraction interface for visual adjustments. Kirsten responded by suggesting to put in a separate chapter for UI and put this in there. Furthermore Kirsten indicated to put issues in the issue tracker for this subject if this is necessary, and then we'll able to discuss them later. This is also true for other issues, please add them to the issue tracker. This makes it possible to put in a placeholder when we get to that topic.
+
+### Planning of meetings
+No comments on current scheduling of the meetings  
+
+## Working group meeting 24 March 2025
 ###	Visual Adjustments
 The changes to the requirements for visual adjustment discussed in the last meeting have been added to the document. We continued reviewing the draft user requirements document.
 
