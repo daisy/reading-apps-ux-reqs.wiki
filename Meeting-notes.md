@@ -1,3 +1,67 @@
+## Working group meeting 7 April 2025
+### Visual Adjustments
+The changes to the requirements for visual adjustment discussed in the last meeting have been added to the document. We continued reviewing the draft user requirements document starting with the Navigation section.
+
+### Navigation
+**Navigate the list of available content and open a selected title:** Priority agreed as MUST HAVE.
+
+**Navigate the content through the Table of Contents (TOC) or by pages:** Priority agreed as MUST HAVE.
+
+**Navigate content forward and backward by chapters, headings, pages, paragraphs:** Priority agreed as MUST HAVE.
+
+**Navigate through content by headings, block items, lines, words and characters by screen reader/assistive technology users:**
+ Priority agreed as MUST HAVE.
+
+Richard indicated that the first two are relevant for text and audio and audio only and text only pages, but it relies on there being page markup. This should be refined by adding if there is page markup. George wants to make sure that we capture the need to be able to efficiently move through the table of contents. We don't need specify how, but one suggestion is to use a shortcut key to get to the table of contents and then keys to jump between items. In addition, Gregorio asked if there is a common shortcut for next/previous page. Richard suggested adding keyboard shortcuts into the placeholder on documentation.
+Ioana makes the remark that we should specify whether the navigation items are specific for text or audio, or do we assume we will always have both. Furthermore, for navigation through various elements we should add if available in the content. Then whether it's audio or text, the expectation is that if it's available in the book, then one should be able to use that information to navigate forwards and backwards. George also mentioned that time-based navigation is important in an audiobook. Charles agreed with this and that it would also be nice to be able to back up by, for example, a minute.
+
+Must be able to navigate content by:
+  - TOC (and focus on current reading position in TOC)
+  - Pages (when marked up)
+  - Chapters, headings, subheadings
+  - Structured elements (for screen readers): headings, block items, lines, words, characters.
+
+TOC should or could have:
+- Tree structure support (expand/collapse).
+- Keyboard navigation (hotkeys/shortcuts, include in placeholder for documentation).
+- Search within TOC.
+- Consider pseudo pages for publications without physical page markup.
+
+Audio & Accessibility:
+- Time-based navigation (10 sec, 1 min, etc.).
+- Backup feature (e.g., to previous paragraph).
+- Support both structure- and time-based navigation for audio.
+- Prioritization:
+- Must: Time-based navigation, 'Where am I?'.
+- Should/Could: Jump to specific time index.
+
+**Read continuously from the current position, pause and resume reading from paused reading location:** Priority agreed as MUST HAVE
+
+**Save progression and return to the saved location on reopening:** Priority: to return to the same page is MUST HAVE, the exact location is SHOULD HAVE (noting this might not be possible)
+
+Sean suggested that the pause and resume seems to be a screen reader functionality and not a user requirement. George replied by suggesting that the requirement here might be for the user to be able to communicate to the reading system where you've got focus.
+
+Read Aloud & Screen Reader Coordination
+- Start read aloud from chosen point.
+- Continuous reading support.
+- Synchronize screen reader focus with reading system.
+- Acknowledge implementation complexity.
+
+Bookmarking & Progression
+- Must: Save progress and return to last page.
+- Should/Could: Return to exact paragraph/audio location.
+
+**Determine location in the content:** Priority agreed as MUST HAVE
+
+Ioana suggested a percentage to see how far along you are in the book. Richard suggests to put percentage as the minimum information and leaving it to the developer to add add more options, depending on the format and what's available within the title.
+
+**Determining Location in Content:** 
+- MUST HAVE: User can identify their place (e.g., percentage).
+- SHOULD HAVE: Chapter, track, page number when available.
+
+### Upcoming meetings
+Meeting of 21st of April is canceled.
+
 ## Working group meeting 31 March 2025
 ### Visual Adjustments
 The changes to the requirements for visual adjustment discussed in the last meeting have been added to the document. We continued reviewing the draft user requirements document. In an effort to try and speed up these conversations, not looking to stop discussion, Richard and Kirsten made a proposal as to what the priority level should be.
@@ -19,7 +83,7 @@ Richard asks if this is a must/should/could in app itself or in operating system
 
 ### Other discussed items:
 There are a couple of additional items that came come up in recent discussions with app developers.
-Font size for menu’s; Larger text should also be reflected in the apps. Yorrick indicated this is quite an important feature. It's something they hear back a lot from customers and should be marked as a must have. Prashant indicated that the text should still fit within the space given. 
+Font size for menus; Larger text should also be reflected in the apps. Yorrick indicated this is quite an important feature. It's something they hear back a lot from customers and should be marked as a must have. Prashant indicated that the text should still fit within the space given. 
 
 George mentioned the requirement that users should/could have the ability to show shortcut keys on display. Richard marked this as a visual adjustment topic. Gautier replied that a lot can be done, the problem is about the space you have in the interface. 
 There will be a placeholder for discussion about shortcut keys and also the need for another section on documentation.
