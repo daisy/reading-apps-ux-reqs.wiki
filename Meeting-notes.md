@@ -1,3 +1,73 @@
+## Working group meeting 14 April 2025
+### Navigation
+The changes to the requirements for navigation discussed in the last meeting have been added to the document. We continued reviewing the draft user requirements document starting with the Read Aloud section.
+
+### Read Aloud
+Read Aloud refers to text-to-speech (TTS) functionality controlled by the app (not human narration or synced audio). Decision to adopt this strict definition for consistency in requirements.
+
+**The user must be able to listen to text-based content using synthetic speech (TTS):** Priority agreed as MUST HAVE.
+**The user must be able to control the starting position of the read aloud:** Priority agreed as MUST HAVE.
+**The user must be able to control the voice and speed of the read aloud:** Priority agreed as MUST HAVE.
+**The user must be able to listen to the read aloud without having to manually advance:** Priority agreed as MUST HAVE.
+**The user must be able to have the content read aloud in the logical reading order:** Priority agreed as MUST HAVE.
+
+Hadrien raised the topic of how navigation is handled. He urged clarification on expected user behaviors, asking whether TTS should begin from a sentence, paragraph, or approximate point. Richard proposed simplifying the requirement by stating that users must simply be able to control where reading begins. Hadrien suggested a breakdown of use cases, distinguishing between selection-based and triggered reading scenarios. Ioana proposed that while simplification was helpful, the ability to synchronize the reading position with visual or screen reader cursors would be ideal. George said this sounds right to him.
+
+Hadrien reiterated the value of segmenting the requirement set based on specific user actions. Richard agreed that read aloud is sometimes used without visible text, for example on mobile lock screens, implying a need to clearly define text display expectations.
+
+Hadrien stressed that users must be able to override incorrect language metadata. Yorick then brought up the need for paragraph or sentence-based playback, especially for learners with dyslexia. Richard proposed making this a new requirement, where users could stop playback at structured intervals.
+
+**The user of read aloud must hear appropriate pauses after headings, paragraphs, list items, etc:** Priority agreed as MUST HAVE.
+
+John added that users may want to adjust pause lengths between content blocks. Charles highlighted word-level playback as helpful for language learners. Hadrien emphasized the need for pitch correction when altering TTS speed.
+
+Pause Control - Customize pauses between sentences, paragraphs, and list items. Not decided whether this is Should or Could have.
+
+**The user must be able to view the text being read aloud:** Priority agreed as MUST HAVE.
+
+**The user must be able to visually emphasize the text being read aloud.** Priority agreed as MUST HAVE.
+
+George strongly advocated for a must-have ability to disable this feature due to health concerns like epilepsy. Hadrien agreed that word-by-word highlighting can be distracting.
+
+**Visual emphasis (highlight, underline, etc.) must be shown during Read Aloud.** Users must be able to turn this off. Priority agreed as MUST have.
+
+**Custom Visual Highlighting - Users should adjust color/style of visual highlighting** Priority agreed as SHOULD have.
+
+**The user of read aloud must hear content in the correct language:** Priority agreed as MUST HAVE.
+
+Overriding default tags and choosing dialects was discussed. George described the confusion caused by dialect switching mid-content, and Hadrien argued for consistent voice settings across language variants.
+
+Should or Could have:
+* Voice Customization - Ability to override default language tag in content. Select preferred dialect/region.
+* Language Switching - Should handle inline language shifts, with toggle to disable auto-switching.
+* Control Over Emphasis - Use semantic cues to modulate voice (pitch, emphasis).
+* Voice Switching by Character (e.g., for plays) - Seen as advanced or experimental.
+* Reading Granularity Control - Allow sentence-by-sentence, paragraph-by-paragraph, or word-by-word playback.
+
+Won’t have (for now):
+* Enforced automatic voice switching for dialects - Too confusing without user override, not suitable for current tech state.
+
+**The user must be able to listen to image alt text.** Priority agreed as MUST HAVE. 
+
+Charles and Ioana agreed that this element must also be skippable, grouping it with other skippable content like footnotes. George introduced semantic expressiveness—using pitch to denote bold or italic text—prompting Charles to back optional implementation if markup was done correctly. Richard remarked that modern TTS engines already support this kind of expressive control.
+
+**TTS must announce alternative text for images** (and similar elements) and must allow user to skip this if desired: Priority agreed as MUST have.
+
+Should or Could have:
+* Semantic Emphasis with Pitch - Adjust pitch or style for bold/italic text.
+
+**The user must be able to listen to math content using synthetic speech (Text To Speech): **Priority agreed as MUST HAVE.
+
+MathML and other accessible math formats must be supported. Verbosity and speed must be adjustable.
+Identified Gaps / To-Do
+* Navigation Requirements - Separate section needed for navigating while reading aloud (skip chapter, table, etc.).
+* Skippable Content - Alt-text, footnotes should be optionally skippable.
+* Clarify Visual Highlighting Granularity - More detail on user control of how much is visually highlighted.
+
+### Upcoming meetings
+Next meeting will be on of 28th of April. Gautier has remarked by email that we need to add requirements to skip, escape and choose verbosity. We can explore these when we review the edited read aloud section.
+Meeting 21st of April is canceled.
+
 ## Working group meeting 7 April 2025
 ### Visual Adjustments
 The changes to the requirements for visual adjustment discussed in the last meeting have been added to the document. We continued reviewing the draft user requirements document starting with the Navigation section.
