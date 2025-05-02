@@ -1,3 +1,99 @@
+## Working group meeting 28 April 2025
+
+The changes to the requirements for Read Aloud discussed in the last meeting have been added to the document. Because the revision of the Read Aloud section was substantial we continued with a second pass of these requirements.
+
+### Read Aloud Second Pass
+Revisions on the below mentioned requirements were agreed upon without discussion:
+
+- The user must be able to listen to text-based content using synthetic speech (TTS).
+- The user must be able to control the starting position of the read aloud.
+
+- The user must be able to read aloud selected parts of the content.
+- The user must be able to listen to the read aloud without having to manually advance to subsequent pages or chapters.
+- The user could be able to choose from a range of read aloud modes.
+- The user must be able to have the content read aloud in the logical reading order.
+- The user of read aloud must hear appropriate pauses after headings, paragraphs, list items, etc.
+- The user could be able to adjust read aloud to change the pause length between content blocks.
+- The user must be able to view the text being read aloud.
+- The user of read aloud must hear content in the correct language. 
+- The user could be able to choose to have semantic expressiveness for read aloud.
+
+The requirements on visual emphasis raised a discussion, the main points are covered below. 
+
+- The user must be able to visually emphasize the text being read aloud and be able to turn this feature off.
+- The user must be able to change the color or style of the visual emphasis.
+
+Hadrien initiated the conversation by discussing the challenge of syncing visual highlights with audio, particularly in paginated views. He raised the issue of whether page turns should trigger narration changes and how TTS engine limitations (such as imprecise boundary events) can affect word-level highlighting. Richard emphasized that while implementation may vary, users should at least have access to synchronized highlighting with some voices and platforms. 
+
+Hadrien also pointed out problems in current systems where large fonts or long sentences lead to only partial sentences being visible during playback, causing disorientation. George supported this by noting that automatic screen jumps mid-sentence are jarring, and suggested smoother scrolling to minimize disruption. Richard proposed a requirement allowing users to control text positioning during read-aloud, while Hadrien suggested offering best practices rather than strict requirements. Avneesh and Richard agreed that playback should begin with the visible text rather than rewinding, to avoid confusing users. Ioana stressed the importance of read-aloud continuing on a locked screen and syncing visually upon unlocking. Hadrien clarified that swipe behavior and screen lock features need to be addressed separately.
+
+Prashant and Sean advocated for both locked and free navigation modes, with Sean recommending users be able to explore the text freely and re-sync with the audio as needed. Richard agreed, suggesting documentation of multiple behavior models. Hadrien posed two key questions: whether users should navigate during audio playback, and what happens when they do. Richard proposed analyzing various existing systems to offer a spectrum of design options. George highlighted that the current discussion applies mainly to users with dyslexia or low vision rather than screen reader users, and introduced the need to consider refreshable Braille displays, which most current systems do not support. Richard mentioned that apps like EasyReader already address this.
+
+Sean suggested a user setting to control playback behavior at page breaks—helpful for handling long sentences. Richard confirmed that configurable playback modes (by sentence, paragraph, page) are under consideration.
+
+John highlighted the need for media control compatibility, such as using keyboard, Bluetooth, or headset commands to control TTS and audio playback. He stressed the need for flexibility in mapping these controls depending on the content type. Richard agreed that documentation is needed here.
+
+Revisions on the below mentioned requirements were discussed and agreed upon:
+
+- The user must be able to listen to math content when using read aloud.
+
+- The user must be able to control the voice and speed of the read aloud.
+  In the discussion about supporting math content like MathML, Hadrien noted that this would require significant development effort.
+  Richard raised the question whether voice selection and speed should be separate requirements. Hadrien strongly agreed, noting the complexity of voice selection—such as gender, region, and availability—and recommended treating it as a standalone requirement. Richard accepted the suggestion and proposed adding optional guidance to enhance usability.
+  Revisions on the below mentioned requirements were shortly mentioned and will be discussed in the next meeting:
+
+- The user must/should/could be able to use read aloud with tables
+
+- The user should be able to decide to skip read aloud of anciallary content
+
+- The user should be able to decide to skip read aloud of navigation content
+
+- The user must/should/could be able to use read aloud with footnotes and endnotes
+
+- The user must/should/could be able to use read aloud with expandable/collapsable content
+  Ioana proposed that users should be able to skip or hear such content and return easily to the main text. Hadrien emphasized the importance of contextually conveying ancillary content, while George recommended adding a section on "skippability, escapability, and notifications," suggesting users be alerted when content like footnotes is skipped. The discussion concluded with Richard acknowledging the complexity and suggesting future sessions to explore these issues further.
+
+  ### Summary of decisions
+  #### Must Have
+
+- User must be able to start Read Aloud from a chosen position or default location.
+
+- Support both screen reader and nonscreen reader Read Aloud behaviors.
+
+- Continuous reading until interrupted.
+
+- Support for visual synchronization and usercontrolled visual emphasis.
+
+- MathML content must be readable via Read Aloud.
+
+- Playback must continue on locked screen (especially on mobile).
+
+- User must be able to control voice and speed.
+
+  #### Should Have
+
+- Media controls support via keyboard, headphones, or OS APIs.
+
+- Allow user to select voices with preview and grouping by region or gender.
+
+- Allow disabling of dialect switching.
+
+- Ability to adjust visual pause duration between elements.
+
+  #### Could Have
+
+- Selectable text for Read Aloud (by word, sentence, paragraph).
+
+- Option to disable visual display during playback.
+
+- Adjust number of words highlighted.
+
+- Semantic expressiveness (e.g. bold/italic styling reflected in speech).
+
+### Upcoming meetings
+
+Next meeting will be on 5th of May.
+
 ## Working group meeting 14 April 2025
 ### Navigation
 The changes to the requirements for navigation discussed in the last meeting have been added to the document. We continued reviewing the draft user requirements document starting with the Read Aloud section.
