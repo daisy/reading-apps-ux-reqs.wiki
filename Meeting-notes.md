@@ -8,13 +8,13 @@ The changes to the requirements for Read Aloud discussed in the last meeting hav
 
 Priority agreed as MUST HAVE.
 
-**The user should be able to decide to skip read aloud of ancillary content**
+**The user must be able to decide to skip read aloud of ancillary content**
 
-Priority agreed as SHOULD HAVE.
+Priority agreed as MUST HAVE.
 
 **The user should be able to decide to skip read aloud of navigation content**
 
-Priority agreed as SHOULD HAVE.
+Priority agreed as MUST HAVE.
 
 **The user must/should/could be able to use read aloud with footnotes and endnotes**
 
@@ -22,7 +22,7 @@ Priority agreed as MUST HAVE.
 
 **The user must/should/could be able to use read aloud with expandable/collapsable content**
 
-Priority agreed as SHOULD HAVE.
+Priority agreed as MUST HAVE.
 
 Expanded content should be read aloud. Collapsed content should not be read unless expanded by the user.
 
