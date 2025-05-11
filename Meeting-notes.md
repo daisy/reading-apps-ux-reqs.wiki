@@ -1,3 +1,53 @@
+## **Working group meeting 5 May 2025**
+
+### Read Aloud
+
+The changes to the requirements for Read Aloud discussed in the last meeting have been added to the document. The discussion continued, focusing on unresolved elements of the "read aloud" feature. The main focus was on complex content like tables, footnotes, and ancillary elements.
+
+**The user must/should/could be able to use read aloud with tables** 
+
+Priority agreed as MUST HAVE.
+
+**The user should be able to decide to skip read aloud of ancillary content**
+
+Priority agreed as SHOULD HAVE.
+
+**The user should be able to decide to skip read aloud of navigation content**
+
+Priority agreed as SHOULD HAVE.
+
+**The user must/should/could be able to use read aloud with footnotes and endnotes**
+
+Priority agreed as MUST HAVE.
+
+**The user must/should/could be able to use read aloud with expandable/collapsable content**
+
+Priority agreed as SHOULD HAVE.
+
+Expanded content should be read aloud. Collapsed content should not be read unless expanded by the user.
+
+George contributed historical user requirements from DAISY, emphasizing the need to suppress automatic reading of page breaks and footnotes due to their disruptive nature, while retaining navigability. He stressed the importance of escapability in table reading, suggesting a simple left-to-right reading with header awareness. Richard and Charles discussed the complexities of presenting tables via read aloud, including whether headers should be repeated and if summaries could be generated. Charles suggested optional inclusion of headers during data cell reading and possibly using AI for table summarization. 
+
+Ioana and Avneesh warned against making read aloud too screen reader-like, emphasizing that it's aimed at users who still rely on visual content (e.g., dyslexic or low-vision users). They advised keeping interactions minimal and not overloading the experience with advanced navigation features. The group agreed that while screen readers offer interactive navigation for tables, read aloud should remain simpler, supporting linear playback and clear escape mechanisms.
+
+Gautier clarified the distinction between "skippability" (automatic omission) and "escapability" (user-initiated exit). George confirmed these terms are well-defined in the DAISY 3 specification, and Avneesh suggested referencing that in documentation.
+
+The consensus was to prioritize simplicity and user control in read aloud features, especially for non-standard content like tables, while clearly defining technical terms to ensure consistent implementation.
+
+Richard emphasized a high-level approach to user requirements, recommending that reading systems allow users to skip or escape from non-core content based on semantics defined in format standards like DAISY or EPUB. Avneesh supported referencing DAISY documentation, noting it had already defined such structures. Ioana suggested user preferences for customization of skipped content on a per-book basis.
+
+Gautier questioned whether a single list of skippable/escapable items is sufficient, emphasizing the importance of accessible and customizable read-aloud features that don’t rely on visual elements.
+
+### Screen Reader Support 
+
+Richard transitioned the conversation to screen reader support, noting that featured we have discussed up to now (visual adjustments, read aloud) are under the control of the reading app developer. However, screen reader features are highly dependent on platform-level and third-party assistive technologies. John argued that the requirement should be for semantically rich content presentation, allowing screen readers to work effectively. Hadrien said that reading systems are not entirely passive in this, important features like switching to scroll mode or concatenating conten documents for better screen reader navigation. Ioana expressed concerns about special “screen reader modes”, advocating for a unified experience that works for everyone.
+
+The group concluded by agreeing to draft a new section focused on screen reader support, emphasizing accessibility without duplicating features unrelated to it. Richard outlined next steps: draft a focused section and review remaining user requirements in upcoming meetings.
+
+### Upcoming meetings
+
+Next meeting will be on 12th of May.
+
 ## Working group meeting 28 April 2025
 
 The changes to the requirements for Read Aloud discussed in the last meeting have been added to the document. Because the revision of the Read Aloud section was substantial we continued with a second pass of these requirements.
