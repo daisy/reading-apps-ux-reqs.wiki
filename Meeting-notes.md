@@ -1,3 +1,117 @@
+## Working group meeting 12 May 2025
+
+### Read Aloud
+
+The changes to the requirements for Read Aloud discussed in the last
+meeting have been added to the document.
+
+In this meeting we discussed the initial draft of screen reader support 
+requirements.
+
+### Screen Reader Support
+
+**The user must be able to use their screen reader in the user
+interface**
+
+Priority agreed as MUST HAVE.
+
+**The user must be able to use their screen reader to leveraging
+semantic markup in the content**
+
+Priority agreed as MUST HAVE.
+
+George recommended clarifying that requirements apply to environments
+where screen readers are actually available. Avneesh emphasized shifting
+the focus from content authorship to rendering practices, arguing for
+clearer wording to avoid confusion. Richard agreed and committed to
+refining the language. George and Avneesh also stressed the importance
+of exposing link types (e.g., footnotes, bibliographic references)
+through semantic markup, reinforcing that this enhances accessibility
+without rewriting content standards.
+
+**The user must be able to use their screen reader in a scrolling mode**
+
+Priority agreed as MUST HAVE.
+
+**Screen reader users must be able to navigate between internal
+hyperlinks**
+
+Priority agreed as MUST HAVE.
+
+Richard stressed the importance of scrolling mode over paginated view
+to enable screen reader features like navigation by headings or
+landmarks. Ioana supported the idea but wondered if it is a
+"should" rather than a "must," given complications with special screen
+reader modes. Richard noted that scrolling mode benefits all users, not
+just screen reader users. This is commonly offered, not really a screen 
+reader mode.
+
+The conversation shifted to hyperlink navigation and whether this
+requires special support. Richard questioned if this is inherently
+available or needs explicit implementation for screen readers. John
+noted that while merging multiple documents into a single scrollable
+view could improve usability, it presents technical challenges such as
+rewriting link addresses and CSS conflicts. Hadrien clarified that
+pagination requires altering content presentation, e.g., through
+multi-column styles, which can disrupt screen reader navigation. He
+proposed an alternative: allow reading systems to extract and present
+lists of headings or other key elements, which would aid navigation
+without modifying the source documents. Avneesh highlighted major
+performance concerns when large HTML documents are used, especially for
+screen reader virtual buffers, advising against full concatenation of
+documents. This reinforced the value of maintaining document structure
+while still enabling effective navigation.
+
+Richard summarized that while paginated views shouldn't be mandatory,
+scrolling views and additional navigation aids (e.g., heading lists)
+could benefit a broader user base. These features might be classified as
+\"should\" rather than \"must.\"
+
+Overall, the group agreed that advanced navigation features should be
+available to all users, not only screen reader users, and reading
+systems should aim to support enhanced navigation structures in
+accessible, performant ways.
+
+To be discussed next time:
+
+- TODO: Screen reader users must be able to use footnotes**
+- TODO: The user should be able to add, review and edit highlights**
+- TODO: The user should be able to add, review and edit notes**
+
+### Current Status Requirement Document
+
+Richard proposed pausing the screen reader section to reassess and clean
+up the document before a broader review. He noted strong progress in
+areas like visual adjustments, read aloud, and navigation, suggesting
+the group steps back for a mini internal review.
+
+On the topic of navigation, Hadrien Gardeur noted 
+that many reading systems have a history feature, but it's unclear when
+it should be triggered, reinforcing the need for a generic requirement.
+Prashant Verma asked about including a "where am I?" feature, which
+Richard promised to check against existing navigation sections.
+
+Richard emphasized the need to revisit untouched areas like library features,
+assessments, and embedded audio, and suggested resuming the conversation
+on "filling in answers."
+
+### Answer Completion And Note-taking
+
+Kirsten highlighted the need for a meeting on user needs related to
+note-taking and saving responses ---features heavily requested by
+educational users. Hadrien cautioned that saving user input---whether
+via apps or web views---brings privacy and security implications. Web
+technologies offer storage options, but many reading apps restrict them.
+Even in offline app scenarios, saving data can be complex due to
+security settings. Richard closed by acknowledging the tension between
+functionality and security. He encouraged Dedicon to bring back early
+user insights, so the team can explore how best to reflect those in the
+requirements.
+
+### Upcoming meetings
+
+Next meeting will be on 19th of May.
+
 ## **Working group meeting 5 May 2025**
 
 ### Read Aloud
