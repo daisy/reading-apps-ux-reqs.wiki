@@ -1,3 +1,114 @@
+## Working group meeting 19 May 2025
+
+### Screen Reader Support
+
+The changes to the requirements for Screen Reader Support discussed in
+the last meeting have been made in the document. We also
+included the requirement discussed last week: letting apps offer
+advanced navigation---like jumping between tables or images---even if
+not defined in the table of contents. This forward-looking idea was
+categorized as a "could have."
+
+Other newly added "must have" user requirements included:
+
+* Screen reader users must be able to navigate confidently between internal hyperlinks.
+* Screen reader users must be able to activate actionable content.
+* Screen reader users must be able to return to their previous reading position.
+* Screen reader users must be able to determine their current location without losing their place.
+
+Richard also noted that placeholders for notetaking and highlighting
+remained in the document, marked "to do." These could be superseded by
+the newly developed section on notes, which the meeting will be
+discussing later in this meeting.
+
+### Next steps for the document
+
+Richard explained that the editors are preparing a public working draft of the
+user requirements to gather feedback---especially from reading service providers and reading app
+developers---on whether the direction and clarity are right. This
+cleaner version, due within a week, will go to groups like Sensotec,
+Dolphin, Colibrio, and EDRLab, who are already involved and well-placed
+to offer input. Planned refinements include a stronger introduction, a
+rebalanced table of contents, and a new section order. Detailed user stories
+will be moved to an annex for clarity. Richard also recalled a point
+raised by Rick Johnson from VitalSource about including browser vendors,
+since many accessibility features depend on browsers. Encouragingly,
+Google's research team, after a recent meeting with Richard in London,
+is reviewing the document closely---signaling that the work could have a
+broader industry impact beyond just reading apps.
+
+### Users added content
+
+Richard introduces this segment by clarifying that users want more than
+just reading---they are asking for interactive features like annotations and
+answering questions, though implementing these is complex. Kirsten
+shared that despite EPUB's benefits, many users at Dedicon still prefer
+Word due to its support for input fields, which EPUB lacks. Richard
+emphasized that while EPUB is mentioned, the goal is a format-neutral,
+user-focused approach.
+
+### Notes
+
+Richard read through the user requirements for adding notes that had been 
+created by a working group at Dedicon.
+
+Richard asked the group for initial reactions and George responded,
+noting that in his experience, users typically just enter plain text
+without formatting, raising the question of whether rich text is really
+necessary.
+
+Sean asked about toggling between notes and related text, prompting
+Kirsten to clarify that notes must be anchored to text but toggling
+isn't required. Avneesh confirmed it's technically feasible. Kirsten
+added that notes can include text or audio with basic formatting, while
+George suggested handwriting support, which Richard marked as a "could"
+feature. Richard also proposed organizing notes by color or label, and
+confirmed editing and deleting as essential. Sean highlighted the need
+for accessible note-taking in higher education, echoed by George and
+John, who stressed alerts for screen reader users. Kirsten mentioned
+upcoming updates on highlighting features. Hadrien explained notes
+usually follow text selection and can also be attached to bookmarks,
+which mark general rather than exact positions. Richard thought that users
+expect bookmarks to be precise, but Hadrien noted layout variations make
+that hard. George suggested allowing math notation in notes,
+and Hadrien added support for audio, handwriting, and even video
+annotations. He warned that handwritten notes need screenshots for
+accurate representation. Charles proposed markdown support.
+
+The group agreed that highlights, bookmarks, and notes
+are core, but future work must address accessibility, media types, and
+structured export. In the meeting chat Cody remarked on the idea of
+taking notes on a bookmark and that this could be extremely useful for
+research. Sean flagged gaps around math notation, braille input, and
+note export.
+
+Avneesh recommended separating note taking from answering
+questions, as the former is less complex and less controversial. He
+suggested moving forward with another draft of the notes section now 
+and discussing details like formatting later. 
+
+### Entering answers
+
+The group had another discussion about the trickier "answer entry" 
+portion. A draft of user requirements was presented from the Dedicon 
+working group.
+
+George asked about the requirement for where no input field is provided, 
+and Kirsten explained that while publishers try to add them, it's hard to predict
+where students need them---users currently rely on notes instead.
+Ideally, students should be able to embed answers in the text or create
+their own fields. Richard likened this to adding fields in PDFs, and the
+group agreed on the concept but saw technical hurdles.
+
+Hadrien noted web views can support forms, but storing data locally is risky; app
+developers have limited control. George suggested a controlled
+environment with structured data, and Kirsten supported cloud sync as a
+long-term goal, with local storage as a practical first step.
+
+The filling in answers topic is challenging because it goes beyond what 
+has been available up to now, and beyond the existing specifications. There 
+are technical implementation issues to consider and data protection also.
+
 ## Working group meeting 12 May 2025
 
 ### Read Aloud
