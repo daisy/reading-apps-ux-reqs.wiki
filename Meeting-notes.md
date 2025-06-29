@@ -1,4 +1,4 @@
-## Working group meeting 23 June 2025**
+## Working group meeting 23 June 2025
 
 The session began with Richard welcoming new participants to the group and outlining the plan for the upcoming period. There will be three sessions before the summer break: on June 23, June 30, and July 7. After a longer summer break, the group will reconvene on September 1. The aim is to complete the 'Filling in Answers' and 'Library and Bookshelf' sections during the upcoming three sessions, allowing the editors to work on the second Public Working Draft over the summer.
 
