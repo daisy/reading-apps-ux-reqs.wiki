@@ -1,3 +1,125 @@
+## Working group meeting 23 June 2025**
+
+The session began with Richard welcoming new participants to the group and outlining the plan for the upcoming period. There will be three sessions before the summer break: on June 23, June 30, and July 7. After a longer summer break, the group will reconvene on September 1. The aim is to complete the 'Filling in Answers' and 'Library and Bookshelf' sections during the upcoming three sessions, allowing the editors to work on the second Public Working Draft over the summer.
+
+### Filling in Answers Developer calls
+
+Since the last discussion on the topic of answer completion, Avneesh,
+Kirsten and Edmar Schut (IT Architect at Dedicon) had conversations with
+several developers of accessible reading apps (Sensotec, Colibrio,
+EDRLab, Dolphin) about the options and challenges for filling in
+answers. Kirsten shared that all developers expressed willingness to
+collaborate and agreed the requirements were relevant, though solutions
+varied---some preferred storing data externally. Challenges remain
+around syncing and standards like DODP and OPDS, which currently lack
+support for answer saving. Avneesh emphasized feasibility within
+limited, local scopes, while Hadrien noted that syncing via OPDS would
+be simple if data representation is standardized. Richard concluded that
+the focus should remain on user needs, not technical constraints, to
+guide the group's next steps.
+
+### Filling in Answers User Requirements
+
+Answer completion is one of the more complex user requirements. The
+topic had been discussed previously, including technical options and
+challenges. In this session, we continued by reviewing the user
+requirements for this topic already outlined in the user requirements
+document. Avneesh cautioned against drifting into technical discussions
+too early, urging the group to prioritize user experience first. Hadrien
+acknowledged that, while avoiding technical terms is helpful,
+distribution methods significantly impact the user experience. Richard
+concluded by affirming the group's intention to remain focused on the
+user requirement level for now and to revisit technical constraints
+later.
+
+**The user must be able to enter answers into input fields provided in a
+publication.**
+
+Priority agreed as MUST HAVE.
+
+Richard clarified that text input is essential, and possibly audio and
+rich content like MathML could be considered, though the latter may be
+too complex. Jason raised concerns about excluding mathematical inputs,
+advocating for flexibility, possibly via text-based math formats or
+optional support for math editors. Richard suggested structuring
+requirements with \"must,\" \"should,\" and \"could\" priorities. George
+supported text input as essential and proposed support for linear math
+formats like LaTeX or Unicode math. He emphasized not requiring MathML
+processing in reading systems. Kirsten de Haan and Avneesh Singh
+confirmed that MathML was not a major topic with developers,
+highlighting the difference between math expressions and MathML. Richard
+proposed allowing linear math and distinguishing it clearly from rich
+math input.
+
+On audio input, Kirsten noted no known use of audio responses in current
+student workflows, which typically use text. Ioana suggested use cases
+where learners listen to audio but input text responses. George proposed
+speech-to-text for input, avoiding audio file storage. John mentioned
+that file uploads, e.g., for music XML in exams, could increase
+flexibility.
+
+**The user must be able to enter different types of answers.**
+
+Priority agreed as MUST HAVE.
+
+**The user must be able to review and edit answers in the input
+fields.**
+
+Priority agreed as MUST HAVE.
+
+Ioana suggested condensing the language to include entering and
+subsequently editing answers more smoothly. Jason raised the idea that
+preservation of state across sessions---like auto-saving---might warrant
+its own distinct requirement due to its implementation complexity. He
+also highlighted the need for flexibility in how saving is handled,
+whether automatic or manual. Kirsten connected the discussion to an
+existing requirement (Number 83) about viewing saved answers upon
+reopening, suggesting it should also cover the ability to edit and
+review, and that this wording might need strengthening from \"should\"
+to \"must.\"
+
+**The user must be able to save answers.**
+
+Priority agreed as MUST HAVE.
+
+**Screen reader users must be able to navigate between input fields.**
+
+Priority agreed as MUST HAVE.
+
+**The user should be able to format answers in text fields using a basic
+rich text editor.**
+
+Priority agreed as SHOULD HAVE.
+
+Kirsten cited use cases where students may need to highlight or style
+text. Hadrien argued that formatting capabilities lie with the content,
+not the reading system, and emphasized that this falls under content
+authoring, not reading system functionality. George suggested Markdown
+as a lightweight formatting option, while Richard questioned whether
+plain text is sufficient or if richer input is needed. Jason noted that
+for complex tasks like essays, users may prefer external editors, but
+simpler answers could be written directly in the reading environment.
+George added that the system should at least support pasting formatted
+text (e.g., from Word), avoiding the need for built-in grammar or spell
+check. Kirsten concluded by noting that workbooks now increasingly
+expect longer, more complex answers, even at primary school level.
+
+To be discussed next time:
+
+* The user should be able to add custom input fields where none exist.
+* The user should be able to see previously saved answers when reopening
+* a book.
+* The user should be able to export answers.
+* The user could be able to synchronize answers across multiple
+* devices.
+* The user could be able to share answers with others (e.g. teachers,
+* students).
+* The user could be able to have their answers automatically checked.
+
+### Upcoming meetings
+
+Next meeting will be on 30th of June
+
 ## Working group meeting 19 May 2025
 
 ### Screen Reader Support
