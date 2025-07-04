@@ -1,3 +1,187 @@
+## Working group meeting 30 June 2025
+
+The changes to the requirements for Filling in Answers discussed in the
+last meeting have been added to the document. Richard continued the
+discussion, focusing on unresolved elements of the \"Filling in
+answers\" feature and the session ended with the first requirements for
+the "Library and Bookshelf" section.
+
+### Filling in Answers
+
+**The user must be able to see previously saved answers when reopening a
+book.**
+
+Priority agreed as MUST HAVE.
+
+George agreed, noting that autosave functionality---such as saving every
+few minutes---is critical to prevent data loss. Richard questioned
+whether automatic saving could be problematic, but George supported the
+approach, stating users can delete entries if needed. The group
+confirmed that resuming answering sessions is a must-have feature.
+
+**The user should be able to export answers.**
+
+Priority agreed as SHOULD HAVE.
+
+**The user could be able to share answers with others (e.g. teachers,
+students).**
+
+Priority agreed as COULD HAVE.
+
+**The user should be able to add custom input fields where none exist.**
+
+Priority agreed as SHOULD HAVE.
+
+George emphasized including question context and enabling two-way
+feedback between students and educators. Kirsten explained current
+practices, where students use Word files with references or copied
+questions, and raised copyright considerations. Ioana supported having
+flexible methods of exporting, whether embedded or referenced.
+
+In addition, Jason suggested the requirement should remain
+high-level---users must be able to share saved responses, with
+implementation details left open. He flagged the potential need for
+unique identifiers and data format specifications if interoperability is
+expected. Sean, in the chat, stressed that exported content must
+preserve key accessibility features like formatting, alt text, and
+emphasis. He also highlighted that export is important for alternative
+format production, such as hard copy braille, and that this need extends
+beyond education use cases, suggesting fillable forms may be relevant.
+
+Gregorio suggested emulating the existing PDF annotation approach used
+by sighted students. However, Hadrien warned against "magical thinking"
+and pointing out the technical complexity and variability among
+publishers' implementations. He argued reading systems alone can\'t
+support such features without clear technical constraints or standards.
+Richard acknowledged these concerns, noting the group is focused on
+specialist providers, not mainstream standardization, but recognized
+this area presents the biggest challenges in defining practical and
+implementable requirements.
+
+Jason suggested educational systems could automate permission handling
+and that reading apps might only need minimal functionality unless
+interfacing with larger systems. George raised privacy/security concerns
+in schools and mentioned standards like QTI used in LMS environments.
+Sean and Craig (via chat) observed that the discussion was now
+stretching beyond reading systems into broader learning applications.
+Gregorio shared a simpler model from Italy where HTML elements are used
+for answers without validation. Avneesh Singh recommended keeping the
+requirement as optional ("could" rather than "must") to encourage
+experimentation and allow clearer use cases to emerge over time. Hadrien
+warned that EPUB may not suit such interactivity and this might lead
+toward web publications. John stressed the importance of accessibility
+and a standard that supports broader, mainstream integration. Richard
+concluded by acknowledging the complexity, but noting this is
+exploratory and that user-centric thinking is still valuable to guide
+future development.
+
+**The user could be able to synchronize answers across multiple
+devices.**
+
+Priority agreed as COULD HAVE.
+
+**The user could be able to have their answers automatically checked.**
+
+Priority agreed as COULD HAVE.
+
+Richard noted these should likely be treated as optional features due to
+implementation challenges. He emphasized scenarios like switching
+classrooms or continuing work from home. Jason raised a key distinction
+between custom inputs and general annotations, asking for clearer
+differentiation in documentation. Richard acknowledged the need for
+clarification and committed to refining the draft accordingly.
+
+### Library and Bookshelf
+
+**The user must have a simple way to log in to the reading system**
+
+Priority agreed as MUST HAVE.
+
+Jason emphasized ensuring authentication methods are compatible with
+modern standards like passkeys and cryptographic authenticators. Richard
+agreed that user requirements should reflect current practices, not
+outdated username/password models. Hadrien questioned the exclusive use
+of the term "library," suggesting broader language like "catalogs,"
+since interactions may also include buying or pre-ordering content. In
+the chat, Craig suggested the term "Reading Materials provider" as a
+more inclusive alternative. Hadrien also raised concerns about
+accessibility barriers when tasks redirect users to external sites or
+apps. Richard concurred, acknowledging issues like inaccessible
+captchas.
+
+Sean added that apps like Vital Source Bookshelf and Capti manage
+bookshelves well, support multiple file types, and offer robust
+text-to-speech features.
+
+**The user could be able to read titles from multiple providers.**
+
+Priority agreed as COULD HAVE. (originally listed as a must)
+
+Jason noted that this depends on the app's scope---general reading apps
+may need it as a must-have, but not specialized systems. George
+suggested including libraries, bookstores, and learning management
+systems (LMSs) as potential sources, noting the opportunity for LMS
+integration. Richard acknowledged this adds complexity but agreed it\'s
+worth including in the user requirements. John pointed out the need for
+users to identify content sources to manage purchases, pre-orders, or
+returns, suggesting metadata for each item. Richard recognized this as a
+valuable requirement not yet captured. In the chat, Sean noted that
+library integration is a \"must-have\", but connecting to purchasing
+systems should be optional for developers. Ultimately, Richard proposed
+categorizing multi-provider support as a "could-have" feature, as not
+all implementations require it.
+
+**The user must have be able to browse and search for titles in the
+collection of the provider and add titles to the bookshelf.**
+
+Priority agreed as MUST HAVE.
+
+Ioana Gandrabur highlighted the importance of integration and
+sideloading from external sources rather than relying solely on in-app
+features, suggesting flexibility and web browser options as preferable.
+Richard supported this idea, noting examples like Kindle and EasyReader.
+Jason emphasized that researchers require more advanced search
+capabilities beyond basic bibliographic data, such as chapter-level
+search in anthologies, and proposed that sophisticated external search
+with import functionality may be a better fit. Richard acknowledged
+these needs and reiterated the value of open systems over closed ones.
+George Kerscher advocated for the ability to search across platforms
+(federated search) and read content from multiple providers in a single
+reading system. In the chat, Hadrien emphasized the value of supporting
+sideloading, web browsing, and API-based catalog browsing (e.g., OPDS).
+Sean supported linking reading apps to external library accounts, and
+endorsed George's federated search idea. Craig likened this to a
+WorldCat-style search model.
+
+### To be discussed next time:
+
+- The user must have a simple way to subscribe to subscription-based
+  products, and to end the subscription.
+- The user must/should/could be able to add titles through
+  sideloading.
+- The user must be able to return titles (and remove them from the
+  bookshelf).
+- The user must be able to download titles and read them offline.
+- The user must be able to sort the bookshelf by multiple criteria
+  (e.g., title, author, date added, and last opened)
+- The user must have a simple way to navigate the list of available
+  publications and open a selected title.
+- The user must have access to the book covers of the titles on the
+  bookshelf.
+- The user must be able to see an up-to-date bookshelf that
+  automatically reflects changes made on other platforms, such as newly
+  added books via the website.
+- The user must be able to view the general title information
+  (metadata) that is available.
+- The user must be able to view the accessibility metadata of a title
+  when available.
+- The user must be able to listen to an audio preview when
+  available.
+
+### Upcoming meetings
+
+Next meeting will be on 7th of July (Last meeting before Summer break)
+
 ## Working group meeting 23 June 2025
 
 The session began with Richard welcoming new participants to the group and outlining the plan for the upcoming period. There will be three sessions before the summer break: on June 23, June 30, and July 7. After a longer summer break, the group will reconvene on September 1. The aim is to complete the 'Filling in Answers' and 'Library and Bookshelf' sections during the upcoming three sessions, allowing the editors to work on the second Public Working Draft over the summer.
