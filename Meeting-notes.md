@@ -1,3 +1,156 @@
+## Working group meeting 7 July 2025
+
+The changes to the requirements for Library, Bookstore and Bookshelf
+discussed in the last meeting have been added to the document. Richard
+continued the discussion, first discussing the planning of the project
+and then focusing on unresolved elements of the "Library, Bookstore and
+Bookshelf" section.
+
+### Planning
+
+In the final pre-summer meeting, Richard Orme outlined plans to publish
+a second public working draft within three weeks, based on recent
+feedback and GitHub issues. After the summer, there will be three more
+weekly meetings (starting September 1). The focus will be on reviewing
+the draft rather than adding major content. Simpler GitHub issues will
+be handled editorially, while complex ones may be discussed in September
+or postponed. Topics like embedded audio and AI may be deferred, with a
+section noting areas not yet addressed for a future version. The aim is
+to finalize a version by the end of September.
+
+### Library, Bookstore and Bookshelf
+
+**The user must have a simple way to subscribe to subscription-based
+products, and to end the subscription.**
+
+Ioana Gandrabur questioned the use of \"must,\" noting that subscription
+management often depends on the service and is commonly handled via a
+web interface rather than directly in reading apps. Jason White
+recommended clarifying what "subscribing" entails from the user's
+perspective in the UR.
+
+Jason raised a broader issue: some apps, like Bookshare Web Reader,
+don't manage content discovery, so the guidelines should allow for such
+models. Richard agreed, emphasizing flexibility in the requirements. Not
+all sections of the user requirements will apply to every reading app.
+An app may still meet high standards even if it lacks features like a
+bookshelf or content discovery. The goal is to create flexible
+guidelines usable by a wide range of app types. This general point will
+be added to the introduction of the document.
+
+Hadrien Gardeur added that the OPDS standard includes interactions like
+buy, borrow, and subscribe, though \"subscribe\" is less defined. He
+suggested framing it as an action enabling regular access to new
+content, potentially shown in a user's bookshelf. George Kerscher
+supported the idea of subscriptions and suggested an additional UR for
+push notifications, where a teacher or content provider can push a title
+to the user's bookshelf, and highlighted the usefulness in educational
+settings to ensure students access the correct materials. Richard
+connected this to feedback from Latin American organizations wanting
+simpler user experiences, not having to search and acquire.
+
+Hadrien cautioned against relying on true push notifications due to
+technical challenges, suggesting pulling as a more practical solution.
+Richard concluded that the language in the user requirement document
+should focus on user experience rather than technical implementation.
+
+**The user must be able to return titles (and remove them from the
+bookshelf).**
+
+Hadrien Gardeur noted that in most public library systems, titles are
+automatically returned, and limits are set by the library system. He
+added that the ability to return content is often a feature of the
+reading system, not the catalog itself.
+
+Jason White questioned whether \"return\" is essentially the same as
+\"delete\" from a user perspective, suggesting it could be integrated
+with the removal function. Ioana Gandrabur agreed, emphasizing that
+users---especially those with cognitive limitations---need a simple way
+to keep bookshelves uncluttered. She supported robust removal options,
+especially when books are auto-selected based on preferences.
+
+Hadrien clarified that returning and deleting are not equivalent:
+returned items move from active loans to history, preserving access to
+notes or enabling re-borrowing. Richard acknowledged that the draft may
+conflate these actions and proposed reframing the requirement around
+removing from the bookshelf, with the system handling specifics based on
+context (loan, download, etc.). The aim is to keep the user experience
+simple without exposing technical complexities.
+
+Priority: for being able to delete titles: MUST-HAVE
+
+**The user must be able to download titles and read them offline.**
+
+Kirsten de Haan explained that some users strongly prefer downloading
+books---for example, when traveling without internet---while others
+prefer streaming. She emphasized the importance of allowing users to
+choose between the two, including where downloads are stored (e.g.,
+internal or external storage, such as SD card). Richard Orme noted that
+streaming isn't currently listed as a requirement and questioned whether
+both options should be. Jason White suggested that if a service offers
+both, users should be able to select their preference ---either as a
+default setting or per title--- similar to how music streaming apps
+function.
+
+**The user must be able to sort the bookshelf by multiple criteria
+(e.g., title, author, date added, and last opened).**
+
+Richard Orme raised whether sorting should be by multiple criteria or
+just allow flexible options like title or last opened. Jason White
+suggested listing common sorting options while keeping flexibility.
+George Kerscher shared his method of organizing books using tags (e.g.,
+GitHub, math), while Hadrien Gardeur noted that collections are more
+common than tags in reading systems. Hadrien also emphasized the
+importance of filtering over sorting and advised keeping requirements
+broad. Sean Loraas proposed generalizing the requirement to include
+standard sorting and user-defined grouping.
+
+**The user must have access to the book covers of the titles on the
+bookshelf.**
+
+Jason White and Hadrien Gardeur questioned how to define this, noting
+that most reading systems display covers but don't support zooming or
+provide alt text for them. Hadrien explained that detailed metadata is
+usually accessed via a separate view (details view). George Kerscher
+agreed, adding that bibliographic and accessibility metadata should be
+visible. Ioana Gandrabur suggested phrasing the requirement
+conditionally: if the cover is available, it should be readable.
+
+**The user must be able to see an up-to-date bookshelf that
+automatically reflects changes made on other platforms, such as newly
+added books via the website.**
+
+It was generally agreed that bookshelf synchronization across
+platforms---e.g., newly borrowed books on a website appearing
+automatically in the app is important for user experience.
+
+**The user must be able to view the general title information (metadata)
+that is available.**
+
+**The user must be able to view the accessibility metadata of a title
+when available.**
+
+There was consensus that users should be able to access detailed
+bibliographic and accessibility metadata via a details view, without
+opening the book itself.
+
+**The user must be able to listen to an audio preview when available.**
+
+The idea of listening to an audio preview from the bookshelf raised
+debate. Hadrien Gardeur clarified that previews, whether audio or text
+samples, typically belong to catalogue functionality rather than the
+bookshelf. George Kerscher and Jason White supported this distinction,
+noting that previews are often handled as separate entities. The group
+concluded that metadata access should remain in scope for the bookshelf,
+while preview features should be limited to the catalogue.
+
+The meeting concluded with thanks and encouragement to submit further
+feedback before work resumes in September.
+
+### Upcoming meetings
+
+Next meeting will be on September 1 (first meeting after Summer break).
+
 ## Working group meeting 30 June 2025
 
 The changes to the requirements for Filling in Answers discussed in the
