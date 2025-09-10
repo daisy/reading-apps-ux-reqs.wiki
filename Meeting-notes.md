@@ -36,11 +36,14 @@ Consensus: keep implementation-agnostic language while emphasizing accessibility
 ### Future consideration 
 
 Richard explained that a new section lists “additional user requirements for future consideration,” clarifying the project must deliver a first edition soon rather than keep meeting indefinitely. The team will publish what’s ready now and transparently park important but out-of-scope items that emerged from working groups, issue feedback, and developer discussions. He noted 2–3 more meetings are planned to review content, and the list helps participants flag anything essential to a minimum viable first edition before closing this phase.
-Richard previewed “future consideration” items: dynamic content based on inputs, tactile/printable output, selective print/export, export for alternate formats, exposing text-run properties to assistive technologies, hyphenation controls, switching between synchronized text+audio and embedded audio, external links, focus/zen mode, reflow of fixed layout, AI inference, parallel views/dual cursor, word counts, clippings, recommendations, and borrowing history.
-Jason urged moving “switching between text+audio and embedded audio” into the embedded-audio section now; Richard/Kirsten agreed to try. Charles asked to add citation tools (APA etc.). 
-Upcoming meetings
-Next meeting will be on 15th of September
 
+Richard previewed “future consideration” items: dynamic content based on inputs, tactile/printable output, selective print/export, export for alternate formats, exposing text-run properties to assistive technologies, hyphenation controls, switching between synchronized text+audio and embedded audio, external links, focus/zen mode, reflow of fixed layout, AI inference, parallel views/dual cursor, word counts, clippings, recommendations, and borrowing history.
+
+Jason urged moving “switching between text+audio and embedded audio” into the embedded-audio section now; Richard/Kirsten agreed to try. Charles asked to add citation tools (APA etc.). 
+
+### Upcoming meetings
+
+Next meeting will be on 15th of September
 
 ## Working group meeting 7 July 2025
 
