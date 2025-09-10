@@ -1,3 +1,47 @@
+## Working group meeting 8 September 2025
+
+Richard outlined the progress made over the summer: a Second Public Working Draft (29 July) and ongoing Editor’s Working Draft; thanks to John for detailed feedback to be reviewed in an editors’ call later this week. 
+
+Richard summarized new/updated sections from the Editor’s Working Draft. The Library and Bookshelf, Entering Answers and Embedded Audio sections were extensively discussed in previous meetings therefore these were reviewed on a high-level:
+
+### Library and bookshelf
+
+Requirements for login, search/browse, acquiring titles, adding titles from diverse sources, subscribing/unsubscribing, removing titles, downloading for offline use, managing/organizing (search within, categorize/tag, enrich metadata), cloud–local synchronization, and previews; George suggested adding side-loading and simple EPUB import (e.g., Thorium), which editors will capture.
+Entering answers
+
+Seen as technically feasible after developer outreach (Edmar, Avneesh, Kirsten); scope is directional rather than a full spec. Requirements include entering/editing/reviewing, saving and restoring when reopening  a book, navigating input fields, rich-text formatting, sharing answers, adding custom fields, cross-device synchronization, and optional auto-checking of answers.
+
+Avneesh questioned pervasive “MUST” language for the optional “entering answers” feature. Richard proposed: the section is optional, but if implemented its requirements are MUSTs. Charles and Avneesh cited precedents (conformance statements; EPUB media overlays) to model the normative wording.
+
+### Embedded audio
+
+This section was introduced by Kirsten and is derived from the Read Aloud section but for pre-recorded (human or synthesized) audio; aims to support synchronized text and audio and, where applicable, audio-only. Requirements include play/position control, continuous reading, correct reading order, text view with optional highlighting, adjusting playback speed without pitch shift, alt-text and math playback, lock-screen/background listening, device media controls, honoring expandable/collapsible state, escaping/ skipping structures, range playback, stop-after paragraph/page/chapter, and adjustable pause lengths.
+
+Discussion focused on collapsed/expandable content: John asked how listeners of embedded/recorded audio discover and expand collapsed content. Richard noted some read-aloud systems wrongly voice hidden content; notification hasn’t been addressed. George said an attribute to mark extended descriptions (in details or linked) is being discussed; treat as skippable with optional auto-expand, cross-file like footnotes. Richard summarized if users choose to skip collapsed content it’s bypassed; otherwise it should be announced. 
+
+John emphasized an audio cue plus a pause/expand mechanism when not viewing text. George proposed configurable “skippable elements” (e.g., page numbers, extended descriptions) and respecting details’ open/closed state. Richard agreed to review inclusion of expandable items in skippable controls. 
+
+Jason urged distinguishing audio-only vs synchronized text+audio requirements. Richard and Kirsten confirmed audio-only is in scope and will verify coverage.
+
+Charles flagged education use cases where answers appear in details; some readers wrongly auto-expand them. Richard and George said readers should respect details’ open/closed state (default closed unless marked open). Jason recommended generic wording now that allows finer control as new attributes standardize.
+
+The meeting continued with new sections that have been added since the publication of the Public Working Draft:
+
+### Miscellaneous 
+
+Kirsten outlined two items: user-friendly documentation and ensuring protected content (DRM) does not hinder readers. George noted DRM is typically applied by distributors, affirmed accessibility must not be impeded, and mentioned rising support for LCP. Richard cautioned against naming specific technologies in a user-requirements document; George agreed. Jason suggested phrasing that favors open, multi-implementation/standards-based protection to preserve user choice of apps/devices.
+
+Consensus: keep implementation-agnostic language while emphasizing accessibility and interoperability.
+
+### Future consideration 
+
+Richard explained that a new section lists “additional user requirements for future consideration,” clarifying the project must deliver a first edition soon rather than keep meeting indefinitely. The team will publish what’s ready now and transparently park important but out-of-scope items that emerged from working groups, issue feedback, and developer discussions. He noted 2–3 more meetings are planned to review content, and the list helps participants flag anything essential to a minimum viable first edition before closing this phase.
+Richard previewed “future consideration” items: dynamic content based on inputs, tactile/printable output, selective print/export, export for alternate formats, exposing text-run properties to assistive technologies, hyphenation controls, switching between synchronized text+audio and embedded audio, external links, focus/zen mode, reflow of fixed layout, AI inference, parallel views/dual cursor, word counts, clippings, recommendations, and borrowing history.
+Jason urged moving “switching between text+audio and embedded audio” into the embedded-audio section now; Richard/Kirsten agreed to try. Charles asked to add citation tools (APA etc.). 
+Upcoming meetings
+Next meeting will be on 15th of September
+
+
 ## Working group meeting 7 July 2025
 
 The changes to the requirements for Library, Bookstore and Bookshelf
