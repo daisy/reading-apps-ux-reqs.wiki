@@ -1,3 +1,123 @@
+## Working group meeting 15 September 2025
+
+Richard set the agenda to review bookmarks, notes, and highlights, plus attribution/recognition and the timeline toward a first edition; he referenced the editors’ working draft dated 11 September and clarified that bookmarks/notes/highlights are distinct but may overlap, with requirements expressed to avoid constraining implementations across text and audio.
+Bookmarks
+
+**The user must be able to create bookmarks**
+Priority agreed as MUST HAVE.
+
+**The user must be able to delete bookmarks**
+
+Priority agreed as MUST HAVE.
+
+**The user must be able to view an overview of all bookmarks and navigate from there**
+
+Priority agreed as MUST HAVE.
+
+The application must provide an overview of bookmarks sorted by their order of appearance in the book. This overview should be presented in a clear and navigable list, enabling users to identify bookmarked positions, select a bookmark to navigate directly to that point in the content. The application could allow the user to jump directly between bookmarks without going via the overview.
+
+Charles asked for bookmark categorization; Richard said it’s not in the draft but could/should be added, noting categorization appears under highlights. George noted tagging effectively categorizes and requested a fast “go to next bookmark”; he urged upgrading direct-jump navigation from “could” to “should,” citing the slowness of menus. Jason proposed a global, cross-document bookmarks list; Richard liked it and, if not feasible now, would park it in future work. Hadrien said power-user readers support such features and Thorium Mobile is considering them; he described desktop/tablet UIs showing text alongside lists of highlights/bookmarks/search, while phones likely use a full-screen list then dismiss to the target; he also noted bookmarks and highlights often share annotations and needn’t be separated, with bookmarks being less precise. Richard confirmed the preamble captures this flexibility and agreed to keep “direct jump between bookmarks” as a “should,” leaving room for varied implementations.
+
+**The user must be able to identify each bookmark**
+
+Priority agreed as MUST HAVE.
+
+**Users should have access to their bookmarks if they open their book on another device**
+
+Priority agreed as SHOULD HAVE.
+
+## Making notes
+
+**The user must be able to create, review, edit and delete notes during reading**
+
+Priority agreed as MUST HAVE.
+
+**The user must be able to view notes in context, such as in a margin, overlay, or other adjacent display that maintains the user’s reading position**
+
+Priority agreed as MUST HAVE.
+
+**Screen reader users must be able to navigate from one note to another**
+
+Priority agreed as MUST HAVE.
+
+**The user must be able to save notes automatically, including during offline use**
+
+Priority agreed as MUST HAVE.
+
+**The user should be able to apply basic formatting to the content of a note**
+
+Priority agreed as SHOULD HAVE.
+
+**The user should be able to hide or show notes, either individually or all at once**
+
+Priority agreed as SHOULD HAVE.
+
+**The user should be able to have notes read aloud, either individually or all in sequence**
+
+Priority agreed as SHOULD HAVE.
+
+**The user should be able to access their notes across multiple devices through synchronization**
+
+Priority agreed as SHOULD HAVE.
+
+**The user should be able to export notes in a structured format**
+
+Priority agreed as SHOULD HAVE.
+
+**The user could organize notes using color coding or labels**
+
+Priority agreed as COULD HAVE.
+
+**The user could be able to create notes in formats beyond plain text, such as handwriting, math notation, or video**
+
+Priority agreed as COULD HAVE.
+
+## Highlighting
+
+**The user must be able to create, review, edit and delete highlights**
+
+Priority agreed as MUST HAVE.
+
+**The user must be able to hide highlights**
+
+Priority agreed as MUST HAVE.
+
+**The user must be able to change the color or category of highlights**
+
+Priority agreed as MUST HAVE.
+
+**The user should be able to navigate from highlight to highlight**
+
+Priority agreed as SHOULD HAVE.
+
+**The user could be able to annotate highlights **
+
+Priority agreed as COULD HAVE.
+
+**The user could have their highlights synchronized across devices**
+
+Priority agreed as SHOULD HAVE.
+
+**The user should be able to export highlighted sections**
+
+Priority agreed as SHOULD HAVE.
+
+Jason raised a concern that highlights should be distinguishable (visually, in Read Aloud, and via screen readers) from the document’s native emphasis; Richard will review how Read Aloud should handle highlights. George suggested associating user-defined names with highlight colors so Read Aloud can announce them, noting export workflows where categorized highlights become study notes. Richard proposed requiring both color and category (as a user label) and strengthening the export requirement. Hadrien reported inconsistent color options across reading systems and weak tag support; he recommended treating color and tags independently (one color per highlight, multiple tags possible) and viewing bookmarks/highlights/notes as fragments with optional attributes. John asked to align synchronization priority across bookmarks, notes, and highlights; Richard agreed to make syncing a “should” for all.
+
+Charles urged consistent auto-save requirements across the trio; Richard confirmed auto-save will be a “must” everywhere. George clarified semantics: a bookmark marks a point, a highlight marks a range, and notes can attach to either; Richard agreed and noted the section will be upgraded accordingly.
+
+### Attribution and Recognition
+
+The current acknowledgements thank DAISY members and note Dedicon’s support; Richard asked whether to also name individuals and their organizations. Jason was fine with the text but suggested the common practice of an alphabetical list of all contributors. Richard cautioned that compiling names from meetings, email, and GitHub is non-trivial and risks omissions; he proposed publishing a draft list for verification before finalizing. Charles endorsed listing individuals and affiliations for recognition and marketing/resumé value; Richard agreed (alphabetical, grouped with orgs, opt-out possible) and said this would go into the third public working draft.
+
+### Forward plan
+
+Richard outlined the forward plan: the group will reconvene on 29 September to review a candidate final public working draft, after which a release candidate will be issued for roughly a three-week comment period. The aim is to finalize by the end of October while minimizing full-group meetings; follow-ups will be handled individually. Jason supported the plan and recommended linking the issue tracker in the introduction and scheduling periodic post-publication reviews to decide on minor vs. major updates. Richard agreed, noting potential future work (e.g., AI features), and confirmed adding the tracker link and review process.
+
+### Upcoming meetings
+
+Next meeting will be on 29th of September (Richard will send a meeting invite)
+
 ## Working group meeting 8 September 2025
 
 Richard outlined the progress made over the summer: a Second Public Working Draft (29 July) and ongoing Editor’s Working Draft; thanks to John for detailed feedback to be reviewed in an editors’ call later this week. 
