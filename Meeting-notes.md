@@ -4,6 +4,7 @@ Richard set the agenda to review bookmarks, notes, and highlights, plus attribut
 Bookmarks
 
 **The user must be able to create bookmarks**
+
 Priority agreed as MUST HAVE.
 
 **The user must be able to delete bookmarks**
