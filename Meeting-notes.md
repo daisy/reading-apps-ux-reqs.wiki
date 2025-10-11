@@ -1,3 +1,30 @@
+## Working group meeting 29 September 2025
+
+### Welcome and agenda
+Richard welcomed participants and noted this is planned to be the last Zoom meeting, aiming to get the group’s work published. He outlined the agenda: report the latest revisions, invite comments on the updated document, revisit the forward plan, and prepare a version for public comment with a view to finalizing it by the end of October.
+
+### Latest revisions to the specification document
+Since the prior meeting on bookmarks, notes, and highlights, the editors held a separate call and updated those sections, ensuring consistency (e.g., auto-save and synchronization) and aligning priorities where features overlap. Incorporating George’s guidance, they clarified semantics - bookmarks mark a point, highlights mark a range, and notes can attach to either - and reordered content to improve clarity for developers and evaluators. Richard added that all open GitHub issues were reviewed; leading to several adjustments in the requirements document, while some were added as items in “additional user requirements for future consideration,” providing a menu for future phases or for other organizations to take forward. The acknowledgements section now alphabetically lists contributors with their organizations (to be corrected during review if needed), a brief MoSCoW explanation was added, and consistency/formatting passes were done. He sought consent to move to a final review; George said it looks “really good.”
+### Forward plan
+Richard proposed a final review version with comments accepted via GitHub, mailing list, or directly; if all goes well, publishing by month-end. Kirsten set dates: release candidate before Oct 10, review to Oct 31, and a definitive version before Nov 11; Richard confirmed he will contact Matt Garrish to review editorial/MoSCoW nuances.
+
+### Dissemination and realizing the benefits
+On dissemination, Jason urged channeling unmet items into DAISY/standards fora and stressed the requirements suit mainstream apps; James agreed. George suggested outreach beyond DAISY and into research circles to influence studies of digital reading; Ioana recommended an executive summary for mainstream audiences and Sarah asked about news apps; Richard confirmed the scope includes serials/journals; Jason added many publishers’ web readers should be addressed and applicability clarified. John advised hosting on the DAISY site and promoting via DAISY channels; Charles urged polishing the document’s visual structure and waiting to contact mainstream developers until the version is “final,” and he plans to brief Amazon’s Accessibility Council in early November. 
+#### Plan for dissemination: 
+- Sharing with DAISY forums and other standards bodies.
+- Reaching out to mainstream reading app developers (e.g., Google, Kobo, Kindle, Vital Source) with a tailored message and an executive summary or abstract.
+- Considering outreach to news reading apps, online learning platforms, and journal publishers.
+- Highlighting the specification on the DAISY website, in newsletters, and blogs.
+
+#### Actions before dissemination: 
+- Visual improvements: Suggestions were made to improve the document’s visual presentation (e.g., better navigation, section icons, and a table of contents) before wider dissemination. 
+- Executive summary: Prepare a condensed version or summary for mainstream organizations to make the document more accessible and engaging.
+Additional comments from the chat:
+- Craig suggested the development of an elevator speech.
+- Ioana opted to reach out to news reading apps, online learning platforms, and journal publishers. Furthermore, she mentioned the idea to reach screen reader developers, to extend in which they need to collaborate with app developers for features to work.
+- Sean thinks it would be great to mention in the reading apps requirements documentation that students still find many publisher reading apps inaccessible or at least challenging to navigate and read in their proprietary reading solutions. Furthermore, he recognized that library journal database resources are often well-developed in terms of accessibility and advanced reading features; use these as benchmarks and examples.
+- Tiffany thinks the specification will be great info for training and development specialists and instruction designers to use as a guidepost.
+
 ## Working group meeting 15 September 2025
 
 Richard set the agenda to review bookmarks, notes, and highlights, plus attribution/recognition and the timeline toward a first edition; he referenced the editors’ working draft dated 11 September and clarified that bookmarks/notes/highlights are distinct but may overlap, with requirements expressed to avoid constraining implementations across text and audio.
